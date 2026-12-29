@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" fill="none" role="img" aria-label="Дмитрий Гребенев — репетитор по информатике и программированию">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0A0917"/>
+      <stop offset="0.5" stop-color="#141029"/>
+      <stop offset="1" stop-color="#08151F"/>
+    </linearGradient>
+    <radialGradient id="auroraViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.75"/>
+      <stop offset="0.55" stop-color="#7C3AED" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraTeal" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.62"/>
+      <stop offset="0.55" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraPink" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F472B6" stop-opacity="0.5"/>
+      <stop offset="0.6" stop-color="#EC4899" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="250" y1="0" x2="1030" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EDE9FE">
+        <animate attributeName="stop-color" values="#EDE9FE;#BAE6FD;#FBCFE8;#EDE9FE" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.35" stop-color="#A78BFA">
+        <animate attributeName="stop-color" values="#A78BFA;#67E8F9;#F9A8D4;#A78BFA" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.68" stop-color="#22D3EE">
+        <animate attributeName="stop-color" values="#22D3EE;#A78BFA;#67E8F9;#22D3EE" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#F0ABFC">
+        <animate attributeName="stop-color" values="#F0ABFC;#5EEAD4;#C4B5FD;#F0ABFC" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="410" y1="0" x2="870" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#A78BFA"/>
+      <stop offset="0.7" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="14" y1="14" x2="1266" y2="386" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0.45"/>
+    </linearGradient>
+    <filter id="softBlur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="58"/>
+    </filter>
+    <filter id="nameGlow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" stroke="#A78BFA" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <style>
+      .star { animation: twinkle 4.5s ease-in-out infinite; }
+      .star:nth-child(3n) { animation-duration: 6.2s; animation-delay: -1.8s; }
+      .star:nth-child(3n+1) { animation-duration: 5.1s; animation-delay: -3.1s; }
+      .star:nth-child(5n) { animation-duration: 7.4s; animation-delay: -0.7s; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.18; }
+        50% { opacity: 0.85; }
+      }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="1280" height="400" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="28" fill="url(#grid)"/>
+
+  <!-- aurora -->
+  <g filter="url(#softBlur)">
+    <ellipse cx="150" cy="110" rx="300" ry="190" fill="url(#auroraViolet)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 70 30; 0 0" dur="15s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1120" cy="280" rx="320" ry="200" fill="url(#auroraTeal)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -80 -35; 0 0" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="930" cy="20" rx="230" ry="150" fill="url(#auroraPink)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -50 40; 0 0" dur="13s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="330" cy="360" rx="240" ry="130" fill="url(#auroraTeal)" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 55 -25; 0 0" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- stars -->
+  <g fill="#E0E7FF">
+    <circle class="star" cx="92" cy="64" r="1.6"/>
+    <circle class="star" cx="188" cy="42" r="1.1"/>
+    <circle class="star" cx="264" cy="96" r="1.5"/>
+    <circle class="star" cx="352" cy="38" r="1.2"/>
+    <circle class="star" cx="436" cy="78" r="1.4"/>
+    <circle class="star" cx="540" cy="34" r="1"/>
+    <circle class="star" cx="642" cy="62" r="1.5"/>
+    <circle class="star" cx="742" cy="30" r="1.1"/>
+    <circle class="star" cx="838" cy="74" r="1.6"/>
+    <circle class="star" cx="926" cy="40" r="1.2"/>
+    <circle class="star" cx="1024" cy="86" r="1.5"/>
+    <circle class="star" cx="1118" cy="52" r="1.1"/>
+    <circle class="star" cx="1196" cy="104" r="1.7"/>
+    <circle class="star" cx="64" cy="188" r="1.3"/>
+    <circle class="star" cx="140" cy="262" r="1.6"/>
+    <circle class="star" cx="232" cy="318" r="1.1"/>
+    <circle class="star" cx="102" cy="344" r="1.4"/>
+    <circle class="star" cx="1184" cy="232" r="1.4"/>
+    <circle class="star" cx="1230" cy="320" r="1.2"/>
+    <circle class="star" cx="1098" cy="356" r="1.6"/>
+    <circle class="star" cx="990" cy="332" r="1.1"/>
+    <circle class="star" cx="884" cy="366" r="1.3"/>
+    <circle class="star" cx="404" cy="352" r="1.2"/>
+    <circle class="star" cx="520" cy="370" r="1.4"/>
+  </g>
+
+  <!-- frame -->
+  <rect x="14" y="14" width="1252" height="372" rx="24" stroke="url(#frameGrad)" stroke-width="1.5"/>
+
+  <!-- kicker -->
+  <g>
+    <rect x="398" y="42" width="484" height="34" rx="17" fill="#8B5CF6" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.38"/>
+    <circle cx="424" cy="59" r="3.5" fill="#2DD4BF">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="640" y="63.5" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="600" letter-spacing="2.2" fill="#C4B5FD">ИНФОРМАТИКА · ПРОГРАММИРОВАНИЕ · ЕГЭ / ОГЭ</text>
+  </g>
+
+  <!-- name -->
+  <text x="640" y="168" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="86" font-weight="800" letter-spacing="1" fill="url(#nameGrad)" filter="url(#nameGlow)">Дмитрий Гребенев</text>
+
+  <!-- animated underline -->
+  <path d="M430 192 H850" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="420" stroke-dashoffset="420">
+    <animate attributeName="stroke-dashoffset" from="420" to="0" dur="1.6s" fill="freeze"/>
+  </path>
+
+  <!-- tagline -->
+  <text x="640" y="236" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="23.5" font-weight="400" fill="#E2E8F0">учу думать кодом — от первой строчки до защиты диплома</text>
+
+  <!-- code line -->
+  <g font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="17.5" font-weight="500">
+    <text x="640" y="282" text-anchor="middle" textLength="510" lengthAdjust="spacing">
+      <tspan fill="#2DD4BF">&gt;</tspan>
+      <tspan fill="#A78BFA" dx="10">while</tspan>
+      <tspan fill="#94A3B8"> (</tspan>
+      <tspan fill="#E2E8F0">curious</tspan>
+      <tspan fill="#94A3B8">) { </tspan>
+      <tspan fill="#67E8F9">learn</tspan>
+      <tspan fill="#94A3B8">(); </tspan>
+      <tspan fill="#67E8F9">build</tspan>
+      <tspan fill="#94A3B8">(); </tspan>
+      <tspan fill="#67E8F9">teach</tspan>
+      <tspan fill="#94A3B8">(); }</tspan>
+    </text>
+    <rect class="cursor" x="902" y="266" width="9" height="19" rx="2" fill="#2DD4BF"/>
+  </g>
+
+  <!-- language pills -->
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="600" fill="#E2E8F0">
+    <g>
+      <rect x="342" y="316" width="82" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="383" y="337" text-anchor="middle">Python</text>
+    </g>
+    <g>
+      <rect x="434" y="316" width="80" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="474" y="337" text-anchor="middle">C / C++</text>
+    </g>
+    <g>
+      <rect x="524" y="316" width="56" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="552" y="337" text-anchor="middle">C#</text>
+    </g>
+    <g>
+      <rect x="590" y="316" width="62" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="621" y="337" text-anchor="middle">Java</text>
+    </g>
+    <g>
+      <rect x="662" y="316" width="74" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="699" y="337" text-anchor="middle">Kotlin</text>
+    </g>
+    <g>
+      <rect x="746" y="316" width="62" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="777" y="337" text-anchor="middle">Rust</text>
+    </g>
+    <g>
+      <rect x="818" y="316" width="52" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="844" y="337" text-anchor="middle">Go</text>
+    </g>
+    <g>
+      <rect x="880" y="316" width="58" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <text x="909" y="337" text-anchor="middle">SQL</text>
+    </g>
+  </g>
+</svg>
