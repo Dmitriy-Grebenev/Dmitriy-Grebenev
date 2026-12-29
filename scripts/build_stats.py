@@ -124,7 +124,7 @@ def build_stats(user: dict) -> str:
 
     # 4 stat tiles
     tiles = [
-        (str(total_contrib), "вкладов за год"),
+        (str(total_contrib), "публичных вкладов за год"),
         (str(repo_count), ru_plural(repo_count, "публичный репозиторий", "публичных репозитория", "публичных репозиториев")),
         (str(stars), ru_plural(stars, "звезда на проектах", "звезды на проектах", "звёзд на проектах")),
         (str(langs_count), ru_plural(langs_count, "язык в репозиториях", "языка в репозиториях", "языков в репозиториях")),
@@ -247,7 +247,7 @@ def build_activity(user: dict) -> str:
         legend += f'<rect x="{lx + i * 16}" y="196" width="11" height="11" rx="3" fill="{c}"/>'
     legend += f'<text x="{lx + 5 * 16 + 4}" y="206" font-family="{FONT}" font-size="10.5" fill="#64748B">больше</text>'
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" fill="none" role="img" aria-label="Активность на GitHub за год">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="226" viewBox="0 0 900 226" fill="none" role="img" aria-label="Публичная активность на GitHub за год">
   <defs>
     <linearGradient id="acBg" x1="0" y1="0" x2="900" y2="226" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#0D0B1B"/><stop offset="0.55" stop-color="#121026"/><stop offset="1" stop-color="#0A1420"/>
@@ -262,8 +262,8 @@ def build_activity(user: dict) -> str:
     </linearGradient>
   </defs>
   <rect x="1" y="1" width="898" height="224" rx="24" fill="url(#acBg)" stroke="url(#acStroke)" stroke-width="1.5"/>
-  <text x="32" y="44" font-family="{FONT}" font-size="20" font-weight="800" fill="#F1F5F9">Активность за год</text>
-  <text x="868" y="45" text-anchor="end" font-family="{FONT}" font-size="12.5" fill="#64748B"><tspan font-family="{FONT}" font-size="18" font-weight="800" fill="url(#acNum)">{total}</tspan>  {ru_plural(total, "вклад", "вклада", "вкладов")}</text>
+  <text x="32" y="44" font-family="{FONT}" font-size="20" font-weight="800" fill="#F1F5F9">Публичная активность за год</text>
+  <text x="868" y="45" text-anchor="end" font-family="{FONT}" font-size="12.5" fill="#64748B"><tspan font-family="{FONT}" font-size="18" font-weight="800" fill="url(#acNum)">{total}</tspan>  {ru_plural(total, "публичный вклад", "публичных вклада", "публичных вкладов")}</text>
   {months}
   {cells}
   {legend}
