@@ -154,11 +154,11 @@
 ## GitHub в цифрах
 
 <p align="center">
-  <img src="assets/stats.svg" alt="GitHub в цифрах: вклады, репозитории, языки" width="100%" />
+  <img src="assets/stats.svg?v=2" alt="GitHub в цифрах: вклады, репозитории, языки" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/activity.svg" alt="График активности на GitHub за год" width="100%" />
+  <img src="assets/activity.svg?v=2" alt="График активности на GitHub за год" width="100%" />
 </p>
 
 <p align="center">

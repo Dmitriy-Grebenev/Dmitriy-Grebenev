@@ -139,11 +139,11 @@ I can start at 4 a.m. and keep going for hours. 🙂
 ## GitHub in numbers
 
 <p align="center">
-  <img src="assets/stats.svg" alt="GitHub stats: contributions, repositories, languages" width="100%" />
+  <img src="assets/stats.svg?v=2" alt="GitHub stats: contributions, repositories, languages" width="100%" />
 </p>
 
 <p align="center">
-  <img src="assets/activity.svg" alt="GitHub contribution activity for the year" width="100%" />
+  <img src="assets/activity.svg?v=2" alt="GitHub contribution activity for the year" width="100%" />
 </p>
 
 <p align="center">
